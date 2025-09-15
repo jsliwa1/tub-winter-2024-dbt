@@ -2,6 +2,9 @@
 
 The task in this programming exercise is to implement a B+ tree. This document describes the grading scheme, code template, gives some hints on the implementation and how to use test cases to drive the implementation. In addition, we explain how to work with JUnit and how to submit code to the evaluation server.
 
+## Personal changes to the original project
+
+Within the confines of the project, the initial code skeleton had been provided. Therefore, the code I wrote myself in order to complete this exercise is always marked between comments `// START` and `// STOP`.
 
 ## Grading
 
